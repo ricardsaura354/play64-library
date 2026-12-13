@@ -5,10 +5,12 @@ Web para consultar un catálogo de videojuegos (centrado en Nintendo 64), filtra
 ## Archivos del proyecto
 
 ```text
-Play64-Library/
-├── index.html
+Play64 Library/
+├── assets/
+│   └── logo.svg
 ├── css/
 │   └── styles.css
 ├── js/
 │   └── app.js
+├── index.html
 └── README.md
